@@ -58,7 +58,7 @@ The **Data Serialization & Schema Registry** market is estimated at **$2.8B–$3
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Protocol Buffers (Protobuf)](https://github.com/protocolbuffers/protobuf)** | <a href="https://github.com/protocolbuffers/protobuf/stargazers"><img src="https://img.shields.io/github/stars/protocolbuffers/protobuf?style=social&color=white" alt="Stars"></a> | Google's language-neutral, platform-neutral extensible mechanism for serializing structured data (open source, 2008). IDL-defined messages, binary wire format + ProtoJSON. Implementations: C++, C#, Dart, Go, Java, Kotlin, Objective-C, Python, JavaScript, Ruby, Swift, and more. |
 | **[Apache Parquet](https://github.com/apache/parquet-format)** | <a href="https://github.com/apache/parquet-format/stargazers"><img src="https://img.shields.io/github/stars/apache/parquet-format?style=social&color=white" alt="Stars"></a> | Open-source, column-oriented data file format for efficient storage/retrieval with high-performance compression. Row groups, column chunks, pages; metadata separated from data for fast querying. |
@@ -71,13 +71,13 @@ The **Data Serialization & Schema Registry** market is estimated at **$2.8B–$3
 | **[MongoDB Extended JSON](https://github.com/mongodb/specifications/blob/master/source/extended-json.rst)** | <a href="https://github.com/mongodb/specifications/stargazers"><img src="https://img.shields.io/github/stars/mongodb/specifications?style=social&color=white" alt="Stars"></a> | Spec for representing BSON in JSON. **Canonical mode** (type-preserving) vs **Relaxed mode** (readable/interoperable). |
 | **[Transit](https://github.com/cognitect/transit-format)** | <a href="https://github.com/cognitect/transit-format/stargazers"><img src="https://img.shields.io/github/stars/cognitect/transit-format?style=social&color=white" alt="Stars"></a> | Format + libraries for conveying values across languages. Encodes extended types (dates, UUIDs, links) as tagged values on JSON or MessagePack. |
 
-> **Star badges** link to each project's stargazers page. Counts are live via shields.io.
+> **Stars_Badges** link to each project's stargazers page. Counts are live via shields.io.
 
 ---
 
 ## 📈 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[FlatBuffers](https://github.com/google/flatbuffers)** | <a href="https://github.com/google/flatbuffers/stargazers"><img src="https://img.shields.io/github/stars/google/flatbuffers?style=social&color=white" alt="Stars"></a> | Google's cross-platform serialization library optimized for **zero-copy access**; read data without parsing/unpacking. Parquet spec mentions it as performant alternative to Thrift for file metadata. |
 | **[Cap'n Proto](https://github.com/capnproto/capnproto)** | <a href="https://github.com/capnproto/capnproto/stargazers"><img src="https://img.shields.io/github/stars/capnproto/capnproto?style=social&color=white" alt="Stars"></a> | Insanely fast data interchange with **zero-copy reads** and built-in RPC; designed as Protobuf successor by its original author (Kenton Varda). |
